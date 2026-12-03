@@ -803,24 +803,9 @@
  ],
  "gfi": [
   {
-   "parts": "16 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "BN.TO"
-  },
-  {
-   "parts": "6 contracts · held by 2 filers",
-   "score": 100,
-   "ticker": "AMZN"
-  },
-  {
    "parts": "8 contracts · held by 4 filers",
    "score": 100,
    "ticker": "T.TO"
-  },
-  {
-   "parts": "31 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "SU.TO"
   },
   {
    "parts": "12 contracts · held by 3 filers",
@@ -828,9 +813,24 @@
    "ticker": "TIH.TO"
   },
   {
+   "parts": "6 contracts · held by 2 filers",
+   "score": 100,
+   "ticker": "AMZN"
+  },
+  {
    "parts": "17 contracts",
    "score": 100,
    "ticker": "ATRL.TO"
+  },
+  {
+   "parts": "16 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "BN.TO"
+  },
+  {
+   "parts": "31 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "SU.TO"
   },
   {
    "parts": "4 contracts",
@@ -843,9 +843,9 @@
    "ticker": "FTT.TO"
   },
   {
-   "parts": "1 contract · held by 3 filers",
+   "parts": "held by 6 filers",
    "score": 30,
-   "ticker": "TSLA"
+   "ticker": "RY.TO"
   },
   {
    "parts": "held by 6 filers",
@@ -853,9 +853,9 @@
    "ticker": "ENB.TO"
   },
   {
-   "parts": "held by 6 filers",
+   "parts": "1 contract · held by 3 filers",
    "score": 30,
-   "ticker": "RY.TO"
+   "ticker": "TSLA"
   },
   {
    "parts": "held by 5 filers",
@@ -875,11 +875,6 @@
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "CNR.TO"
-  },
-  {
-   "parts": "held by 3 filers",
-   "score": 15,
    "ticker": "CSU.TO"
   },
   {
@@ -893,14 +888,9 @@
    "ticker": "MDT"
   },
   {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "CCO.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "EFN.TO"
+   "parts": "held by 3 filers",
+   "score": 15,
+   "ticker": "CNR.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -910,22 +900,12 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "ATD.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "FTS.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "TD.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
    "ticker": "BAM"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "MFC.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -935,12 +915,37 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "MFC.TO"
+   "ticker": "TD.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "EFN.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "FTS.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "ATD.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "CCO.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "SLF.TO"
+   "ticker": "DOL.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "PPL.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -955,17 +960,7 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "TFII.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "SHOP.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "CNQ.TO"
+   "ticker": "SLF.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -975,12 +970,17 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "PPL.TO"
+   "ticker": "SHOP.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "DOL.TO"
+   "ticker": "TFII.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "CNQ.TO"
   }
  ],
  "lobby": [],
