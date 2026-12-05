@@ -743,52 +743,28 @@
    "desc": "Other Mineral Fuels, Oils and Products",
    "ticker": "SU.TO",
    "value": "17016.48"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-06",
-   "dept": "pc",
-   "desc": "Services Related to the Assessment of Potentially Contaminated Sites",
-   "ticker": "ATRL.TO",
-   "value": "41400.0"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-06",
-   "dept": "pc",
-   "desc": "Other Mineral Fuels, Oils and Products",
-   "ticker": "SU.TO",
-   "value": "13629.95"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-06",
-   "dept": "pc",
-   "desc": "Other Mineral Fuels, Oils and Products",
-   "ticker": "SU.TO",
-   "value": "15444.68"
   }
  ],
  "gfi": [
   {
-   "parts": "31 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "SU.TO"
-  },
-  {
-   "parts": "16 contracts",
+   "parts": "15 contracts",
    "score": 100,
    "ticker": "ATRL.TO"
-  },
-  {
-   "parts": "8 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "T.TO"
   },
   {
    "parts": "15 contracts · held by 4 filers",
    "score": 100,
    "ticker": "BN.TO"
+  },
+  {
+   "parts": "29 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "SU.TO"
+  },
+  {
+   "parts": "8 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "T.TO"
   },
   {
    "parts": "11 contracts · held by 3 filers",
@@ -811,9 +787,9 @@
    "ticker": "FTT.TO"
   },
   {
-   "parts": "1 contract · held by 3 filers",
+   "parts": "held by 6 filers",
    "score": 30,
-   "ticker": "TSLA"
+   "ticker": "RY.TO"
   },
   {
    "parts": "held by 6 filers",
@@ -821,9 +797,9 @@
    "ticker": "ENB.TO"
   },
   {
-   "parts": "held by 6 filers",
+   "parts": "1 contract · held by 3 filers",
    "score": 30,
-   "ticker": "RY.TO"
+   "ticker": "TSLA"
   },
   {
    "parts": "held by 5 filers",
@@ -838,12 +814,17 @@
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "TRP.TO"
+   "ticker": "CSU.TO"
   },
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "CSU.TO"
+   "ticker": "TRP.TO"
+  },
+  {
+   "parts": "1 contract",
+   "score": 15,
+   "ticker": "MDT"
   },
   {
    "parts": "held by 3 filers",
@@ -854,11 +835,6 @@
    "parts": "1 contract",
    "score": 15,
    "ticker": "MOS"
-  },
-  {
-   "parts": "1 contract",
-   "score": 15,
-   "ticker": "MDT"
   },
   {
    "parts": "held by 2 filers",
@@ -873,12 +849,7 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "TD.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "CM.TO"
+   "ticker": "FTS.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -888,7 +859,12 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "ATD.TO"
+   "ticker": "CM.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "EFN.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -898,27 +874,12 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "FTS.TO"
+   "ticker": "TD.TO"
   },
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "EFN.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "PPL.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "DOL.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "CP.TO"
+   "ticker": "ATD.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -938,17 +899,32 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "QSR.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
    "ticker": "TFII.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
+   "ticker": "PPL.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
    "ticker": "CNQ.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "DOL.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "CP.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "QSR.TO"
   }
  ],
  "lobby": [],
