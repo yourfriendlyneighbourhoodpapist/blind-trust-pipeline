@@ -1,791 +1,6 @@
 {
- "contracts": [
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-28",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "53293.66"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-26",
-   "dept": "pc",
-   "desc": "Other Professional Services not Elsewhere Specified",
-   "ticker": "ATRL.TO",
-   "value": "305386.78"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-25",
-   "dept": "csc-scc",
-   "desc": "Diesel Fuel",
-   "ticker": "SU.TO",
-   "value": "14700.0"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-25",
-   "dept": "csc-scc",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "36750.0"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-24",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "118227.18"
-  },
-  {
-   "co": "Suncor Energy",
-   "date": "2026-09-24",
-   "dept": "dnd-mdn",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "95738.12"
-  },
-  {
-   "co": "Amazon Web Services (AWS)",
-   "date": "2026-09-24",
-   "dept": "dnd-mdn",
-   "desc": "Rental of computer equipment related to production and operations (P&O) environment-All servers, storage, printers, etc. (includes all relat",
-   "ticker": "AMZN",
-   "value": "4075180.6"
-  },
-  {
-   "co": "FINNING INTERNATIONAL INC",
-   "date": "2026-09-22",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "FTT.TO",
-   "value": "42961.71"
-  },
-  {
-   "co": "FINNING INTERNATIONAL INC",
-   "date": "2026-09-21",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "FTT.TO",
-   "value": "95549.98"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-21",
-   "dept": "pc",
-   "desc": "Other Mineral Fuels, Oils and Products",
-   "ticker": "SU.TO",
-   "value": "24457.49"
-  },
-  {
-   "co": "TELUS COMMUNICATIONS INC.",
-   "date": "2026-09-21",
-   "dept": "ssc-spc",
-   "desc": "Computer Services (includes IT solutions / deliverables as well as IT Managed Services)",
-   "ticker": "T.TO",
-   "value": "18795.6"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-18",
-   "dept": "csc-scc",
-   "desc": "Diesel Fuel",
-   "ticker": "SU.TO",
-   "value": "12600.0"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-18",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "103231.38"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-17",
-   "dept": "pc",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "19155.63"
-  },
-  {
-   "co": "TELUS COMMUNICATIONS COMPANY",
-   "date": "2026-09-17",
-   "dept": "ssc-spc",
-   "desc": "Voice Communications Services",
-   "ticker": "T.TO",
-   "value": "84530.29"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-16",
-   "dept": "dnd-mdn",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "80615.88"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-16",
-   "dept": "dnd-mdn",
-   "desc": "Heavy fuel oil",
-   "ticker": "SU.TO",
-   "value": "77374.5"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-15",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "32307.36"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-15",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "34342.68"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-15",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "29821.94"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-15",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "21360.61"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-14",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "86128.12"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-09-14",
-   "dept": "rcmp-grc",
-   "desc": "Electric lighting, distribution and control equipment",
-   "ticker": "BN.TO",
-   "value": "14673.36"
-  },
-  {
-   "co": "TOROMONT INDUSTRIES LTD.",
-   "date": "2026-09-11",
-   "dept": "dnd-mdn",
-   "desc": "Rental of machinery, office furniture and fixtures and other equipment",
-   "ticker": "TIH.TO",
-   "value": "10569.65"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-11",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "22426.15"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-11",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "77994.15"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-11",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Engineering consultants - Other",
-   "ticker": "ATRL.TO",
-   "value": "68234.04"
-  },
-  {
-   "co": "TESLA MOTORS CANADA INC",
-   "date": "2026-09-11",
-   "dept": "tc",
-   "desc": "ROAD MOTOR VEHICLES",
-   "ticker": "TSLA",
-   "value": "142945.0"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-10",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "15761.41"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS",
-   "date": "2026-09-09",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "101183.57"
-  },
-  {
-   "co": "Calgary Telus Convention Centre",
-   "date": "2026-09-09",
-   "dept": "dnd-mdn",
-   "desc": "Hospitality",
-   "ticker": "T.TO",
-   "value": "22174.5"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-09",
-   "dept": "pc",
-   "desc": "Diesel Fuel",
-   "ticker": "SU.TO",
-   "value": "134400.0"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-08",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "86023.35"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-08",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "31705.17"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-08",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Engineering services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "32839.16"
-  },
-  {
-   "co": "FINNING INTERNATIONAL INC",
-   "date": "2026-09-04",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "FTT.TO",
-   "value": "24099.6"
-  },
-  {
-   "co": "TOROMONT INDUSTRIES LTD.",
-   "date": "2026-09-03",
-   "dept": "isc-sac",
-   "desc": "Processing Machinery",
-   "ticker": "TIH.TO",
-   "value": "149467.5"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-09-03",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "19938.24"
-  },
-  {
-   "co": "AMAZON WEB SERVICES CANADA, INC.",
-   "date": "2026-09-02",
-   "dept": "dnd-mdn",
-   "desc": "Rental of computer equipment related to production and operations (P&O) environment-All servers, storage, printers, etc. (includes all relat",
-   "ticker": "AMZN",
-   "value": "1695000.0"
-  },
-  {
-   "co": "AMAZON WEB SERVICES CANADA, INC.",
-   "date": "2026-09-02",
-   "dept": "dnd-mdn",
-   "desc": "Rental of computer equipment related to production and operations (P&O) environment-All servers, storage, printers, etc. (includes all relat",
-   "ticker": "AMZN",
-   "value": "22600.0"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-02",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "70974.86"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-09-01",
-   "dept": "dfo-mpo",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "32266.26"
-  },
-  {
-   "co": "Suncor Energy",
-   "date": "2026-09-01",
-   "dept": "dnd-mdn",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "95758.96"
-  },
-  {
-   "co": "Suncor Energy",
-   "date": "2026-09-01",
-   "dept": "dnd-mdn",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "95758.96"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-01",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Engineering consultants - Other",
-   "ticker": "ATRL.TO",
-   "value": "169583.19"
-  },
-  {
-   "co": "Suncor (Coastal MOuntain)",
-   "date": "2026-08-31",
-   "dept": "dnd-mdn",
-   "desc": "Heavy fuel oil",
-   "ticker": "SU.TO",
-   "value": "29417.74"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-31",
-   "dept": "pc",
-   "desc": "Other Mineral Fuels, Oils and Products",
-   "ticker": "SU.TO",
-   "value": "17506.99"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-31",
-   "dept": "pc",
-   "desc": "Diesel Fuel",
-   "ticker": "SU.TO",
-   "value": "18380.25"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Services related to the care and maintenance of contaminated sites",
-   "ticker": "BN.TO",
-   "value": "12672.79"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "15836.71"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "16435.21"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "17033.71"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "16219.75"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "16219.75"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "16219.75"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Waterworks and sewage systems",
-   "ticker": "BN.TO",
-   "value": "12003.42"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-31",
-   "dept": "rcmp-grc",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "BN.TO",
-   "value": "24150.27"
-  },
-  {
-   "co": "TELUS COMMUNICATIONS COMPANY",
-   "date": "2026-08-31",
-   "dept": "ssc-spc",
-   "desc": "Communications/ Networking Equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
-   "ticker": "T.TO",
-   "value": "24099.51"
-  },
-  {
-   "co": "TELUS COMMUNICATIONS COMPANY",
-   "date": "2026-08-31",
-   "dept": "ssc-spc",
-   "desc": "Communications/ Networking Equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
-   "ticker": "T.TO",
-   "value": "16024.52"
-  },
-  {
-   "co": "Suncor",
-   "date": "2026-08-28",
-   "dept": "dnd-mdn",
-   "desc": "Heavy fuel oil",
-   "ticker": "SU.TO",
-   "value": "11212.3"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-28",
-   "dept": "pc",
-   "desc": "Diesel Fuel",
-   "ticker": "SU.TO",
-   "value": "17382.07"
-  },
-  {
-   "co": "BROOKS CORNING COMPANY LTD",
-   "date": "2026-08-26",
-   "dept": "dfo-mpo",
-   "desc": "Computer equipment related to Production and Operations (P&O) environment - All servers, storage, printers, etc. (includ",
-   "ticker": "GLW",
-   "value": "19752.43"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-26",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "18670.18"
-  },
-  {
-   "co": "Calgary Telus Convention Centre",
-   "date": "2026-08-25",
-   "dept": "dnd-mdn",
-   "desc": "Other Business services not Elsewhere Specified",
-   "ticker": "T.TO",
-   "value": "12954.9"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-24",
-   "dept": "pc",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "15968.88"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-21",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "34469.5"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-21",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Engineering services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "381224.56"
-  },
-  {
-   "co": "BROOKS CORNING COMPANY LTD",
-   "date": "2026-08-20",
-   "dept": "dfo-mpo",
-   "desc": "Computer equipment related to Production and Operations (P&O) environment - All servers, storage, printers, etc. (includ",
-   "ticker": "GLW",
-   "value": "14086.88"
-  },
-  {
-   "co": "BROOKS CORNING COMPANY LTD",
-   "date": "2026-08-20",
-   "dept": "dfo-mpo",
-   "desc": "Other furniture and fixtures including parts",
-   "ticker": "GLW",
-   "value": "17987.7"
-  },
-  {
-   "co": "AMAZON WEB SERVICES CANADA, INC.",
-   "date": "2026-08-20",
-   "dept": "dnd-mdn",
-   "desc": "Information technology and telecommunications consultants",
-   "ticker": "AMZN",
-   "value": "564954.8"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-20",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Engineering consultants - Other",
-   "ticker": "ATRL.TO",
-   "value": "11790.66"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-20",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Engineering consultants - Other",
-   "ticker": "ATRL.TO",
-   "value": "120585.27"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-08-19",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "11427.55"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-19",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "134928.81"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-18",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "11545.65"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-18",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "29393.96"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "12707.26"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Highways, roads and streets",
-   "ticker": "BN.TO",
-   "value": "34052.87"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "33237.59"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "12438.51"
-  },
-  {
-   "co": "BROOKS CORNING COMPANY LTD",
-   "date": "2026-08-17",
-   "dept": "dfo-mpo",
-   "desc": "Computer equipment related to Production and Operations (P&O) environment - All servers, storage, printers, etc. (includ",
-   "ticker": "GLW",
-   "value": "13945.32"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-17",
-   "dept": "dnd-mdn",
-   "desc": "Gasoline",
-   "ticker": "SU.TO",
-   "value": "70282.45"
-  },
-  {
-   "co": "TOROMONT CAT (QUÉBEC)",
-   "date": "2026-08-14",
-   "dept": "dnd-mdn",
-   "desc": "Rental of machinery, office furniture and fixtures and other equipment",
-   "ticker": "TIH.TO",
-   "value": "14256.9"
-  },
-  {
-   "co": "Medtronic Canada ULC",
-   "date": "2026-08-14",
-   "dept": "dnd-mdn",
-   "desc": "Measuring, controlling, laboratory, medical and optical equipment and parts",
-   "ticker": "MDT",
-   "value": "254815.0"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-14",
-   "dept": "pc",
-   "desc": "Other Mineral Fuels, Oils and Products",
-   "ticker": "SU.TO",
-   "value": "12439.76"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-14",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "31642.85"
-  },
-  {
-   "co": "TELUS HEALTH CARE CENTRES INC.",
-   "date": "2026-08-13",
-   "dept": "hc-sc",
-   "desc": "Physicians and surgeons",
-   "ticker": "T.TO",
-   "value": "70134.76"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-13",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "41813.08"
-  },
-  {
-   "co": "TELUS COMMUNICATIONS COMPANY",
-   "date": "2026-08-13",
-   "dept": "ssc-spc",
-   "desc": "Professional Services-Information technology and/or telecommunications",
-   "ticker": "T.TO",
-   "value": "316511.39"
-  },
-  {
-   "co": "Suncor",
-   "date": "2026-08-12",
-   "dept": "dnd-mdn",
-   "desc": "Heavy fuel oil",
-   "ticker": "SU.TO",
-   "value": "17791.9"
-  },
-  {
-   "co": "AMAZON WEB SERVICES CANADA, INC.",
-   "date": "2026-08-12",
-   "dept": "dnd-mdn",
-   "desc": "Rental of computer equipment related to production and operations (P&O) environment-All servers, storage, printers, etc. (includes all relat",
-   "ticker": "AMZN",
-   "value": "2569620.0"
-  },
-  {
-   "co": "Mosaic Interpretation Services",
-   "date": "2026-08-07",
-   "dept": "cics-scic",
-   "desc": "Interpretation services",
-   "ticker": "MOS",
-   "value": "11000.0"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-07",
-   "dept": "pc",
-   "desc": "Other Mineral Fuels, Oils and Products",
-   "ticker": "SU.TO",
-   "value": "17016.48"
-  }
- ],
+ "contracts": [],
  "gfi": [
-  {
-   "parts": "15 contracts",
-   "score": 100,
-   "ticker": "ATRL.TO"
-  },
-  {
-   "parts": "15 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "BN.TO"
-  },
-  {
-   "parts": "29 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "SU.TO"
-  },
-  {
-   "parts": "8 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "T.TO"
-  },
-  {
-   "parts": "11 contracts · held by 3 filers",
-   "score": 100,
-   "ticker": "TIH.TO"
-  },
-  {
-   "parts": "5 contracts · held by 2 filers",
-   "score": 85,
-   "ticker": "AMZN"
-  },
-  {
-   "parts": "4 contracts",
-   "score": 60,
-   "ticker": "GLW"
-  },
-  {
-   "parts": "3 contracts",
-   "score": 45,
-   "ticker": "FTT.TO"
-  },
   {
    "parts": "held by 6 filers",
    "score": 30,
@@ -795,11 +10,6 @@
    "parts": "held by 6 filers",
    "score": 30,
    "ticker": "ENB.TO"
-  },
-  {
-   "parts": "1 contract · held by 3 filers",
-   "score": 30,
-   "ticker": "TSLA"
   },
   {
    "parts": "held by 5 filers",
@@ -812,9 +22,29 @@
    "ticker": "BMO.TO"
   },
   {
+   "parts": "held by 4 filers",
+   "score": 20,
+   "ticker": "SU.TO"
+  },
+  {
+   "parts": "held by 4 filers",
+   "score": 20,
+   "ticker": "T.TO"
+  },
+  {
+   "parts": "held by 4 filers",
+   "score": 20,
+   "ticker": "BN.TO"
+  },
+  {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "CSU.TO"
+   "ticker": "TSLA"
+  },
+  {
+   "parts": "held by 3 filers",
+   "score": 15,
+   "ticker": "TIH.TO"
   },
   {
    "parts": "held by 3 filers",
@@ -822,49 +52,19 @@
    "ticker": "TRP.TO"
   },
   {
-   "parts": "1 contract",
-   "score": 15,
-   "ticker": "MDT"
-  },
-  {
    "parts": "held by 3 filers",
    "score": 15,
    "ticker": "CNR.TO"
   },
   {
-   "parts": "1 contract",
+   "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "MOS"
+   "ticker": "CSU.TO"
   },
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "NTR.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "BAM"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "FTS.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "MFC.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "CM.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "EFN.TO"
+   "ticker": "AMZN"
   },
   {
    "parts": "held by 2 filers",
@@ -874,7 +74,27 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
+   "ticker": "BAM"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "CM.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "MFC.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
    "ticker": "TD.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "NTR.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -882,19 +102,14 @@
    "ticker": "ATD.TO"
   },
   {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "BCE.TO"
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "EFN.TO"
   },
   {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "SLF.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "SHOP.TO"
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "FTS.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -904,12 +119,17 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "PPL.TO"
+   "ticker": "CP.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "CNQ.TO"
+   "ticker": "SLF.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "PPL.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -919,12 +139,22 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "CP.TO"
+   "ticker": "CNQ.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
    "ticker": "QSR.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "SHOP.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "BCE.TO"
   }
  ],
  "lobby": [],
