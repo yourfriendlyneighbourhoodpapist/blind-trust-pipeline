@@ -591,72 +591,9 @@
    "desc": "Other professional services not elsewhere specified",
    "ticker": "ATRL.TO",
    "value": "134928.81"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-18",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "11545.65"
-  },
-  {
-   "co": "SUNCOR ENERGY PRODUCTS PARTNERSHIP",
-   "date": "2026-08-18",
-   "dept": "dnd-mdn",
-   "desc": "Diesel fuel",
-   "ticker": "SU.TO",
-   "value": "29393.96"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "12707.26"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Highways, roads and streets",
-   "ticker": "BN.TO",
-   "value": "34052.87"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "33237.59"
-  },
-  {
-   "co": "BROOKFIELD GLOBAL INTEGRATED",
-   "date": "2026-08-18",
-   "dept": "rcmp-grc",
-   "desc": "Institutional buildings",
-   "ticker": "BN.TO",
-   "value": "12438.51"
   }
  ],
  "gfi": [
-  {
-   "parts": "15 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "BN.TO"
-  },
-  {
-   "parts": "10 contracts · held by 3 filers",
-   "score": 100,
-   "ticker": "TIH.TO"
-  },
-  {
-   "parts": "25 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "SU.TO"
-  },
   {
    "parts": "6 contracts · held by 4 filers",
    "score": 100,
@@ -668,6 +605,21 @@
    "ticker": "ATRL.TO"
   },
   {
+   "parts": "10 contracts · held by 3 filers",
+   "score": 100,
+   "ticker": "TIH.TO"
+  },
+  {
+   "parts": "23 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "SU.TO"
+  },
+  {
+   "parts": "11 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "BN.TO"
+  },
+  {
    "parts": "4 contracts · held by 2 filers",
    "score": 70,
    "ticker": "AMZN"
@@ -675,12 +627,17 @@
   {
    "parts": "3 contracts",
    "score": 45,
-   "ticker": "FTT.TO"
+   "ticker": "GLW"
   },
   {
    "parts": "3 contracts",
    "score": 45,
-   "ticker": "GLW"
+   "ticker": "FTT.TO"
+  },
+  {
+   "parts": "held by 6 filers",
+   "score": 30,
+   "ticker": "ENB.TO"
   },
   {
    "parts": "1 contract · held by 3 filers",
@@ -691,11 +648,6 @@
    "parts": "held by 6 filers",
    "score": 30,
    "ticker": "RY.TO"
-  },
-  {
-   "parts": "held by 6 filers",
-   "score": 30,
-   "ticker": "ENB.TO"
   },
   {
    "parts": "held by 5 filers",
@@ -710,12 +662,12 @@
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "TRP.TO"
+   "ticker": "CSU.TO"
   },
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "CSU.TO"
+   "ticker": "TRP.TO"
   },
   {
    "parts": "held by 3 filers",
@@ -725,32 +677,12 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "CCO.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "CM.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "MFC.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "NTR.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "FTS.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
    "ticker": "BAM"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "TD.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -760,17 +692,37 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "ATD.TO"
+   "ticker": "CM.TO"
   },
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "TD.TO"
+   "ticker": "FTS.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "CCO.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "NTR.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "MFC.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "ATD.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "PPL.TO"
+   "ticker": "SLF.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -780,7 +732,12 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "SLF.TO"
+   "ticker": "TFII.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "DOL.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -795,17 +752,12 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "DOL.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
    "ticker": "QSR.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "TFII.TO"
+   "ticker": "PPL.TO"
   },
   {
    "parts": "held by 1 filer",
