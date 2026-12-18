@@ -575,37 +575,11 @@
    "desc": "Engineering consultants - Other",
    "ticker": "ATRL.TO",
    "value": "120585.27"
-  },
-  {
-   "co": "Toromont Cat",
-   "date": "2026-08-19",
-   "dept": "dnd-mdn",
-   "desc": "Ships and boats",
-   "ticker": "TIH.TO",
-   "value": "11427.55"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-08-19",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "134928.81"
   }
  ],
  "gfi": [
   {
-   "parts": "6 contracts · held by 4 filers",
-   "score": 100,
-   "ticker": "T.TO"
-  },
-  {
-   "parts": "13 contracts",
-   "score": 100,
-   "ticker": "ATRL.TO"
-  },
-  {
-   "parts": "10 contracts · held by 3 filers",
+   "parts": "9 contracts · held by 3 filers",
    "score": 100,
    "ticker": "TIH.TO"
   },
@@ -615,9 +589,19 @@
    "ticker": "SU.TO"
   },
   {
+   "parts": "6 contracts · held by 4 filers",
+   "score": 100,
+   "ticker": "T.TO"
+  },
+  {
    "parts": "11 contracts · held by 4 filers",
    "score": 100,
    "ticker": "BN.TO"
+  },
+  {
+   "parts": "12 contracts",
+   "score": 100,
+   "ticker": "ATRL.TO"
   },
   {
    "parts": "4 contracts · held by 2 filers",
@@ -637,17 +621,17 @@
   {
    "parts": "held by 6 filers",
    "score": 30,
+   "ticker": "RY.TO"
+  },
+  {
+   "parts": "held by 6 filers",
+   "score": 30,
    "ticker": "ENB.TO"
   },
   {
    "parts": "1 contract · held by 3 filers",
    "score": 30,
    "ticker": "TSLA"
-  },
-  {
-   "parts": "held by 6 filers",
-   "score": 30,
-   "ticker": "RY.TO"
   },
   {
    "parts": "held by 5 filers",
@@ -662,12 +646,12 @@
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "CSU.TO"
+   "ticker": "TRP.TO"
   },
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "TRP.TO"
+   "ticker": "CSU.TO"
   },
   {
    "parts": "held by 3 filers",
@@ -677,27 +661,7 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "BAM"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "TD.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "EFN.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "CM.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "FTS.TO"
+   "ticker": "MFC.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -712,7 +676,7 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "MFC.TO"
+   "ticker": "FTS.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -720,14 +684,29 @@
    "ticker": "ATD.TO"
   },
   {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "SLF.TO"
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "TD.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "BAM"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "CM.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "EFN.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "BCE.TO"
+   "ticker": "CP.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -737,7 +716,7 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "DOL.TO"
+   "ticker": "PPL.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -747,22 +726,27 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
+   "ticker": "BCE.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
    "ticker": "SHOP.TO"
   },
   {
    "parts": "held by 1 filer",
    "score": 5,
+   "ticker": "SLF.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "DOL.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
    "ticker": "QSR.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "PPL.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "CP.TO"
   }
  ],
  "lobby": [],
