@@ -303,57 +303,28 @@
    "desc": "Ships and boats",
    "ticker": "TIH.TO",
    "value": "19938.24"
-  },
-  {
-   "co": "AMAZON WEB SERVICES CANADA, INC.",
-   "date": "2026-09-02",
-   "dept": "dnd-mdn",
-   "desc": "Rental of computer equipment related to production and operations (P&O) environment-All servers, storage, printers, etc. (includes all relat",
-   "ticker": "AMZN",
-   "value": "1695000.0"
-  },
-  {
-   "co": "AMAZON WEB SERVICES CANADA, INC.",
-   "date": "2026-09-02",
-   "dept": "dnd-mdn",
-   "desc": "Rental of computer equipment related to production and operations (P&O) environment-All servers, storage, printers, etc. (includes all relat",
-   "ticker": "AMZN",
-   "value": "22600.0"
-  },
-  {
-   "co": "ATKINSRÉALIS CANADA INC.",
-   "date": "2026-09-02",
-   "dept": "pwgsc-tpsgc",
-   "desc": "Other professional services not elsewhere specified",
-   "ticker": "ATRL.TO",
-   "value": "70974.86"
   }
  ],
  "gfi": [
-  {
-   "parts": "9 contracts · held by 3 filers",
-   "score": 100,
-   "ticker": "TIH.TO"
-  },
   {
    "parts": "14 contracts · held by 4 filers",
    "score": 100,
    "ticker": "SU.TO"
   },
   {
-   "parts": "7 contracts",
+   "parts": "9 contracts · held by 3 filers",
    "score": 100,
+   "ticker": "TIH.TO"
+  },
+  {
+   "parts": "6 contracts",
+   "score": 90,
    "ticker": "ATRL.TO"
   },
   {
    "parts": "3 contracts · held by 4 filers",
    "score": 65,
    "ticker": "T.TO"
-  },
-  {
-   "parts": "3 contracts · held by 2 filers",
-   "score": 55,
-   "ticker": "AMZN"
   },
   {
    "parts": "3 contracts",
@@ -368,12 +339,12 @@
   {
    "parts": "held by 6 filers",
    "score": 30,
-   "ticker": "RY.TO"
+   "ticker": "ENB.TO"
   },
   {
    "parts": "held by 6 filers",
    "score": 30,
-   "ticker": "ENB.TO"
+   "ticker": "RY.TO"
   },
   {
    "parts": "1 contract · held by 3 filers",
@@ -386,6 +357,11 @@
    "ticker": "BNS.TO"
   },
   {
+   "parts": "1 contract · held by 2 filers",
+   "score": 25,
+   "ticker": "AMZN"
+  },
+  {
    "parts": "held by 4 filers",
    "score": 20,
    "ticker": "BMO.TO"
@@ -393,12 +369,12 @@
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "TRP.TO"
+   "ticker": "CNR.TO"
   },
   {
    "parts": "held by 3 filers",
    "score": 15,
-   "ticker": "CNR.TO"
+   "ticker": "TRP.TO"
   },
   {
    "parts": "held by 3 filers",
@@ -413,17 +389,12 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "BAM"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
    "ticker": "TD.TO"
   },
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "CM.TO"
+   "ticker": "NTR.TO"
   },
   {
    "parts": "held by 2 filers",
@@ -438,37 +409,22 @@
   {
    "parts": "held by 2 filers",
    "score": 10,
-   "ticker": "NTR.TO"
+   "ticker": "EFN.TO"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "BAM"
+  },
+  {
+   "parts": "held by 2 filers",
+   "score": 10,
+   "ticker": "CM.TO"
   },
   {
    "parts": "held by 2 filers",
    "score": 10,
    "ticker": "CCO.TO"
-  },
-  {
-   "parts": "held by 2 filers",
-   "score": 10,
-   "ticker": "EFN.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "CNQ.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "PPL.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "SLF.TO"
-  },
-  {
-   "parts": "held by 1 filer",
-   "score": 5,
-   "ticker": "BCE.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -478,7 +434,12 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
-   "ticker": "TFII.TO"
+   "ticker": "CNQ.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "SLF.TO"
   },
   {
    "parts": "held by 1 filer",
@@ -488,7 +449,22 @@
   {
    "parts": "held by 1 filer",
    "score": 5,
+   "ticker": "PPL.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "BCE.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
    "ticker": "CP.TO"
+  },
+  {
+   "parts": "held by 1 filer",
+   "score": 5,
+   "ticker": "TFII.TO"
   },
   {
    "parts": "held by 1 filer",
